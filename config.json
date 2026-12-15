@@ -1,0 +1,13 @@
+{
+  "name": "Roadside LiDAR + Camera + Thermal (R-LiViT)",
+  "description": "Two point cloud episodes from a roadside sensor mast at urban intersections, day and night, with 3D cuboids, track IDs, and RGB and thermal photo context.",
+  "type": "project",
+  "categories": [
+    "import",
+    "pointclouds",
+    "project",
+    "automotive"
+  ],
+  "icon": "https://raw.githubusercontent.com/supervisely-ecosystem/roadside-lidar-camera-thermal-perception/master/cover.png",
+  "icon_cover": true
+}
