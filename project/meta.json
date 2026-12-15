@@ -1,0 +1,88 @@
+{
+    "classes": [
+        {
+            "title": "Car",
+            "description": "",
+            "shape": "cuboid_3d",
+            "color": "#0091FF",
+            "geometry_config": {},
+            "id": 232299,
+            "hotkey": ""
+        },
+        {
+            "title": "Pedestrian",
+            "description": "",
+            "shape": "cuboid_3d",
+            "color": "#FF3C3C",
+            "geometry_config": {},
+            "id": 232300,
+            "hotkey": ""
+        },
+        {
+            "title": "Cyclist",
+            "description": "",
+            "shape": "cuboid_3d",
+            "color": "#FFAA00",
+            "geometry_config": {},
+            "id": 232301,
+            "hotkey": ""
+        },
+        {
+            "title": "Motorcycle",
+            "description": "",
+            "shape": "cuboid_3d",
+            "color": "#BE5AFF",
+            "geometry_config": {},
+            "id": 232302,
+            "hotkey": ""
+        },
+        {
+            "title": "Bus",
+            "description": "",
+            "shape": "cuboid_3d",
+            "color": "#00C878",
+            "geometry_config": {},
+            "id": 232303,
+            "hotkey": ""
+        },
+        {
+            "title": "Truck",
+            "description": "",
+            "shape": "cuboid_3d",
+            "color": "#FFE600",
+            "geometry_config": {},
+            "id": 232304,
+            "hotkey": ""
+        },
+        {
+            "title": "Tramway",
+            "description": "",
+            "shape": "cuboid_3d",
+            "color": "#00E6E6",
+            "geometry_config": {},
+            "id": 232305,
+            "hotkey": ""
+        }
+    ],
+    "tags": [
+        {
+            "name": "track_id",
+            "value_type": "any_number",
+            "color": "#8A680F",
+            "id": 14717,
+            "hotkey": "",
+            "applicable_type": "objectsOnly",
+            "classes": [],
+            "target_type": "all"
+        }
+    ],
+    "projectType": "point_cloud_episodes",
+    "projectSettings": {
+        "multiView": {
+            "enabled": false,
+            "tagName": null,
+            "tagId": null,
+            "isSynced": false
+        }
+    }
+}
