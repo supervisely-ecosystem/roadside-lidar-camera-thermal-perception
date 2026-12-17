@@ -8,6 +8,6 @@
     "project",
     "automotive"
   ],
-  "icon": "https://raw.githubusercontent.com/supervisely-ecosystem/roadside-lidar-camera-thermal-perception/master/cover.png",
+  "icon": "https://raw.githubusercontent.com/supervisely-ecosystem/roadside-lidar-camera-thermal-perception/master/icon.png",
   "icon_cover": true
 }
